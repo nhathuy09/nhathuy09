@@ -1,40 +1,47 @@
-# Hi there, I'm Võ Nhật Huy 👋 🚀
-### 👨‍💻 About Me
-- 🎓 I'm a Developer passionate about **Embedded Systems**, **IoT**, and **Web Development**.
-- 🔭 Currently working on: **Smart Home AI Multi Agents** and **E-commerce Web Systems**.
-- 🌱 Learning: Deepening my knowledge in **AI Integration** and **System Optimization**.
-- 💬 Ask me about: **Java, Python, C++** or anything tech-related!
+<h1 align="center">Võ Nhật Huy</h1>
 
----
+<p align="center">
+  <strong>Embedded Systems &amp; IoT Developer</strong><br>
+  <a href="https://www.linkedin.com/in/huy-v%C3%B5-8a7081313">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:vohuy1275@gmail.com">Email</a> &nbsp;·&nbsp;
+  <a href="https://www.facebook.com/share/18CYCTUg1i/?mibextid=wwXIfr">Facebook</a>
+</p>
 
-### 🛠 Tech Stack
+I build robots that can hold a conversation and smart home systems that understand Vietnamese. I write C++ firmware for ESP32 boards and develop Python services and web interfaces for connected devices.
 
-| Category | Skills |
-| :--- | :--- |
-| **Languages** | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=java&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) |
-| **Web Tech** | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white) |
-| **Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![VSCode](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white) ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat&logo=arduino&logoColor=white) |
+## Selected projects
 
----
+### [GDU Robot Assistant](https://github.com/nhathuy09/RobotAssistantGDU)
 
-### 🐍 Contribution Snake
+I built a voice interface for a robot at Gia Định University. A wake word starts a conversation with Gemini Live. I put motor commands on a [separate queue](https://github.com/nhathuy09/RobotAssistantGDU/blob/2db712494b3ac4a378228b836f6b595a873921ef/core/gemini_api.py#L224-L247) so the robot can turn while it talks.
+
+`Raspberry Pi` `Python` `asyncio`
+
+### [Smart Home Assistant](https://github.com/nhathuy09/smart-home-system)
+
+*“Tắt đèn sau 30 phút”* means “Turn off the lights in 30 minutes.” One of [four specialized agents](https://github.com/nhathuy09/smart-home-system/blob/41b056355796f58901a1bf2997d66a8f7e0b3df3/my_agent/agent.py#L24-L139) schedules the request in PostgreSQL. When the timer expires, the controller sends the command to an ESP32 over MQTT.
+
+`ESP32` `MQTT` `Google ADK`
+
+### [Automated Toll Gate](https://github.com/nhathuy09/ETC_system)
+
+An ESP32-CAM photographs each vehicle as it approaches. YOLO locates the license plate and PaddleOCR reads it. The [toll service](https://github.com/nhathuy09/ETC_system/blob/856650930f305963488b74df8d3b05d74cda9121/handle.py#L130-L170) checks the prepaid balance, deducts the fee, and signals the gate to open.
+
+`FastAPI` `Node-RED` `MySQL`
+
+### [Smart Building Energy Analytics](https://github.com/nhathuy09/Smart_building_energy_analytics/tree/main/notebooks/smart_building_energy)
+
+I compared [503,910 power readings](https://github.com/nhathuy09/Smart_building_energy_analytics/blob/70c54c1d7cee3db24ade6ee698192e993134424e/notebooks/smart_building_energy/reports/final/project_final_summary.json) with hourly averages to flag unusual demand. A Grafana dashboard shows when demand peaks and which appliances use the most energy.
+
+`Kafka` `Apache Spark` `Cassandra`
+
+**More projects** &nbsp; [JavaFX staff manager](https://github.com/nhathuy09/MyJavaProject) · [Coffee shop storefront](https://github.com/nhathuy09/Web_coffee)
+
+## GitHub contributions
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nhathuy09/nhathuy09/output/github-contribution-grid-snake-dark.svg" />
     <img src="https://raw.githubusercontent.com/nhathuy09/nhathuy09/output/github-contribution-grid-snake.svg" alt="Snake moving through nhathuy09's GitHub contributions" />
   </picture>
-</p>
-
----
-
-### 📫 Connect with me
-<p align="left">
-<a href="https://www.facebook.com/share/18CYCTUg1i/?mibextid=wwXIfr" target="blank"><img align="center" src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
-<a href="https://www.linkedin.com/in/huy-v%C3%B5-8a7081313" target="blank"><img align="center" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:vohuy1275@gmail.com" target="blank"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-</p>
-
----
-<p align="center">
-  <i>"Code is like humor. When you have to explain it, it’s bad."</i>
 </p>
